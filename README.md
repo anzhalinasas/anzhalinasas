@@ -19,10 +19,10 @@ Interested in Web Development, Backend Development and Databases.
 
 ## 👩‍💻 About Me
 
-- Software Development student at a technical secondary school in Poland
+- Third-Year Software Development student at a technical secondary school in Poland
 - Interested in Web and Backend Development
 - Currently expanding my programming knowledge and practical skills
-- Motivated to learn new technologies and gain real-world experience
+- Looking for an internship or junior-level opportunity to gain hands-on experience and contribute to real-world projects
 
 ## 💻 Technical Skills
 
