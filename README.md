@@ -1,21 +1,19 @@
 
 <div align="center">
-  <img src="./giphy.gif" width="200" align="right" alt="Programmer coding animation">
 
-  # Hi, I'm Anzhalina! 👋
+# Hi, I'm Anzhalina! 👋
 
-  ### Software Development Student
+### Software Development Student
 
-  📍 Katowice, Poland
+📍 Katowice, Poland
 
-  Interested in Web Development, Backend Development and Databases.
+Interested in Web Development, Backend Development and Databases.
 
-  <a href="https://www.linkedin.com/in/anzhalina-sas/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
+<a href="https://www.linkedin.com/in/anzhalina-sas/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
 </div>
-
-<br clear="right">
 
 ---
 
