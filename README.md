@@ -63,4 +63,4 @@
 
 ## 📫 Contact
 
-- LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/anzhalina-sas/)
