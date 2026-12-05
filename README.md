@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./giphy.gif" width="300" align="right" alt="Programmer coding animation">
+  <img src="./giphy.gif" width="200" align="right" alt="Programmer coding animation">
 
   # Hi, I'm Anzhalina! 👋
 
